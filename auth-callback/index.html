@@ -24,7 +24,7 @@
       <h1>Opening TrueCost…</h1>
       <p>If TrueCost doesn’t open by itself, tap the button and choose <strong>Open</strong>.</p>
       <a class="button" id="open-button" href="#">Open TrueCost</a>
-      <p class="muted">This works only on the iPhone where you asked for the email, with TrueCost installed.</p>
+      <p class="muted">This works only on the phone where you asked for the email, with TrueCost installed.</p>
     </div>
     <div class="card" id="used" hidden>
       <h1>This link has already been used</h1>
@@ -35,7 +35,7 @@
     // Email links from Supabase land here when a browser (not iOS) opens them, for
     // example from Proton Mail into Brave. Pass only the one-time code (or an error)
     // on to the app. The code is useless without the secret the TrueCost app on that
-    // iPhone holds (PKCE), so nothing here can sign anyone in by itself.
+    // phone holds (PKCE), so nothing here can sign anyone in by itself.
     (function () {
       var q = new URLSearchParams(location.search);
       var keep = new URLSearchParams();

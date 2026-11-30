@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.evenstickerco.truecost",
+      "sha256_cert_fingerprints": [
+        "6A:B9:F9:7F:7C:3A:F1:ED:49:47:01:C3:70:E7:41:E3:D5:D9:31:CD:53:A8:15:08:AA:FC:8F:96:98:79:4C:FA"
+      ]
+    }
+  }
+]
